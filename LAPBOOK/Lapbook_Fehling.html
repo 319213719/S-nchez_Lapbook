@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lapbook Interactivo - Método de Fehling</title>
+    <style>
+        :root {
+            --primary: #1f5c4d;
+            --secondary: #3b8b74;
+            --accent: #d4eadd;
+            --bg: #f4f6f5;
+            --text: #2d2d2d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #e0e5e3;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 20px;
+            background: var(--secondary);
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            background: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        section {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px dashed #ccc;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .caption {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            font-size: 0.8rem;
+        }
+
+        .error-msg {
+            color: #721c24;
+            background-color: #f8d7da;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Optimización del Método de Fehling</h1>
+    <p>Análisis mediante Técnicas Electroquímicas</p>
+</header>
+
+<nav>
+    <button onclick="show('intro')">Introducción</button>
+    <button onclick="show('just')">Justificación</button>
+    <button onclick="show('obj')">Objetivos</button>
+    <button onclick="show('res')">Resultados</button>
+    <button onclick="show('conc')">Conclusiones</button>
+    <button onclick="show('bib')">Bibliografía</button>
+</nav>
+
+<div class="container">
+
+    <!-- INTRODUCCIÓN -->
+    <section id="intro" class="active">
+        <div class="card">
+            <h2>Introducción</h2>
+            <p>Hermann von Fehling desarrolló en 1848 el "licor de Fehling" para detectar azúcares reductores mediante la reducción de Cobre (II). En 2007, Reyes Salas y colaboradores modernizaron la técnica usando electrodos para una potenciometría confiable.</p>
+            <div class="img-container">
+                <img src="I1.jfif" alt="Introducción 1">
+                <p class="caption">Preparación de soluciones en el laboratorio.</p>
+            </div>
+            <div class="img-container">
+                <img src="I2.jfif" alt="Introducción 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- JUSTIFICACIÓN -->
+    <section id="just">
+        <div class="card">
+            <h2>Justificación</h2>
+            <p>El método tradicional requiere entre 40 y 60 minutos por muestra. Esta optimización busca reducir tiempos drásticamente para permitir la automatización y eficiencia en la industria alimentaria.</p>
+            <div class="img-container">
+                <img src="J1.jfif" alt="Justificación">
+            </div>
+        </div>
+    </section>
+
+    <!-- OBJETIVOS -->
+    <section id="obj">
+        <div class="card">
+            <h2>Objetivos</h2>
+            <ul>
+                <li>Optimizar el método de Fehling para reducir tiempos.</li>
+                <li>Implementar Polarografía Diferencial de Impulsos (DPP).</li>
+                <li>Cuantificar múltiples muestras con alta sensibilidad y reproducibilidad.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="res">
+        <div class="card">
+            <h2>Resultados</h2>
+            <p>Gráficas obtenidas mediante Polarografía y tablas de cuantificación:</p>
+            
+            <div class="img-container">
+                <img src="R1.jfif" alt="Resultado 1">
+                <p class="caption">Curva de valoración 1</p>
+            </div>
+            <div class="img-container">
+                <img src="R2.jfif" alt="Resultado 2">
+                <p class="caption">Curva de valoración 2</p>
+            </div>
+            <div class="img-container">
+                <img src="R3.jfif" alt="Resultado 3">
+                <p class="caption">Comparativa de señales electroquímicas</p>
+            </div>
+            <div class="img-container">
+                <img src="R4.jfif" alt="Resultado 4">
+                <p class="caption">Tabla de datos experimentales</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCLUSIONES -->
+    <section id="conc">
+        <div class="card">
+            <h2>Conclusiones</h2>
+            <p>Se determinó que a mayores porcentajes de cobre (II) remanente (cerca al 40%), los valores son más precisos. Existe una tendencia clara de concordancia con los valores teóricos conforme aumenta el porcentaje.</p>
+            <div class="img-container">
+                <img src="C1.jfif" alt="Conclusión">
+                <p class="caption">Gráfica de tendencia final</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIBLIOGRAFÍA -->
+    <section id="bib">
+        <div class="card">
+            <h2>Bibliografía</h2>
+            <p>[1] Fehling, H. (1848). Quantitative Bestimmung von Zucker.</p>
+            <p>[2] Khan, T. H. (1979). Titrimetric determination of reducing sugars.</p>
+            <p>[3] Preza, J. (2007). Estudio electroquímico aplicado a azúcares. UNAM.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Si no ves las imágenes, asegúrate de que los archivos (I1.jfif, R1.jfif, etc.) estén en la misma carpeta que este archivo HTML.</p>
+</footer>
+
+<script>
+    function show(id) {
+        document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
